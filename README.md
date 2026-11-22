@@ -1,6 +1,6 @@
 # Marketplace – Desafio Técnico Back-End (MongoDB) – Parte 1
 
-**Aluno:** _preencha seu nome_ — **Turma:** _preencha sua turma_
+**Aluno:** Israel Lemes — **Turma:** 3DSM - FATEC Jacareí
 
 API simples de marketplace (vendedores, produtos e pedidos) com Node.js, Express e MongoDB (Mongoose).
 
