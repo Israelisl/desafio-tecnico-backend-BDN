@@ -1,3 +1,4 @@
+require('dotenv').config({ quiet: true });
 const assert = require('node:assert/strict');
 const { MongoClient, ObjectId } = require('mongodb');
 const { realizarCheckout, CheckoutError } = require('./checkout');

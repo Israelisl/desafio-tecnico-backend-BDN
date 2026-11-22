@@ -1,3 +1,4 @@
+require('dotenv').config({ quiet: true });
 const { MongoClient, ObjectId } = require('mongodb');
 
 class CheckoutError extends Error {
