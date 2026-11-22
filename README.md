@@ -7,7 +7,7 @@ API simples de marketplace (vendedores, produtos e pedidos) com Node.js, Express
 ## Estrutura
 
 O projeto é monolítico: todo o código (conexão, modelos e rotas) está em um único arquivo, o [index.js](index.js).
-Os arquivos `exemplo_markplace.txt` e `exemplo_mongodb.txt` são os exemplos de referência do enunciado.
+Os scripts `checkout.js` e `testar.js` usam o driver `mongodb` e leem a conexão de `process.env.MONGO_URI`.
 
 ## Instalação
 

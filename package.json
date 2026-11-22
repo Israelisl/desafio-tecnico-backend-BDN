@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "desafio-tecnico-backend-bdn",
   "version": "1.0.0",
   "description": "Marketplace simples com Node.js, Express e MongoDB (Mongoose)",
@@ -14,6 +14,7 @@
   "dependencies": {
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
+    "mongodb": "^7.9.1",
     "mongoose": "^9.12.3"
   }
 }
