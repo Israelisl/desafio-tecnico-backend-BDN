@@ -1,22 +1,19 @@
 ﻿{
-    "name":  "desafio-tecnico-backend-bdn",
-    "version":  "1.0.0",
-    "description":  "Marketplace simples com Node.js, Express e MongoDB (Mongoose)",
-    "main":  "src/server.js",
-    "scripts":  {
-                    "start":  "node src/server.js",
-                    "dev":  "node --watch src/server.js",
-                    "test":  "node --test test/marketplace.test.js"
-                },
-    "keywords":  [
-
-                 ],
-    "author":  "",
-    "license":  "ISC",
-    "type":  "commonjs",
-    "dependencies":  {
-                         "dotenv":  "^18.0.10",
-                         "express":  "^5.3.0",
-                         "mongoose":  "^9.12.3"
-                     }
+  "name": "desafio-tecnico-backend-bdn",
+  "version": "1.0.0",
+  "description": "Marketplace simples com Node.js, Express e MongoDB (Mongoose)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.12.3"
+  }
 }
